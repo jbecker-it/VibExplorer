@@ -20,7 +20,9 @@ import androidx.compose.material.icons.filled.Slideshow
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.graphics.vector.ImageVector
+import androidx.compose.ui.input.pointer.isCtrlPressed
 import androidx.compose.ui.input.pointer.isSecondaryPressed
+import androidx.compose.ui.input.pointer.isShiftPressed
 import androidx.compose.ui.input.pointer.pointerInput
 import com.vibexplorer.app.data.FileKind
 import com.vibexplorer.app.ui.theme.WinColors
